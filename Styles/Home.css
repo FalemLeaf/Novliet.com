@@ -1,4 +1,4 @@
-@import url(./Fonts.css);
+@import url(/Styles/Fonts.css);
 @import url(Animation.css);
 :root {
   --pri: #842325;                    /* main brand color */
