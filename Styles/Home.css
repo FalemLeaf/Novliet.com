@@ -1,0 +1,136 @@
+@import url(./Fonts.css);
+:root {
+  --pri: #842325;                    /* main brand color */
+  
+  --sec: #171717;                    /* main background */
+  --sec-2: #202020;                  /* surface background */
+  --sec-3: #282C2F;                  /* card background */
+  --sec-ov: rgba(26, 26, 26, 0.75);   /* overlay background */
+  --sec-sb: rgba(41, 41, 41, 0.5);   /* subtle background */
+  --pri-crnr: #91272B;                 /* card corner color */
+
+  --acc: #FFE500;                    /* highlight color */
+
+  --txt: #FFFFFF;                    /* main text */
+  --txt-mt: rgba(255, 255, 255, 0.5);/* muted text */
+
+  --tint: #5C68A0;                   /* card tint */
+}
+html{
+    background-color: var(--sec);
+    font-family: jet;
+}
+body{
+    margin: 0;
+    nav{
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        width: 100%;
+        z-index: 100;
+        
+        .navTop{
+            display: flex;
+            background-color: var(--pri);
+            align-items: center;
+            height: 50px;
+            border-bottom: 5px solid var(--pri-crnr);
+            box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.5);
+            .logo{
+                width: auto;
+                height: 30px;
+                margin-left: 8%;
+            }
+            .navLinks{
+                display: flex;
+                list-style-type: none;
+                width: 100%;
+                justify-content: space-between;
+                margin: 0;
+                height: 50px;
+                li{
+                    display: flex;
+                    margin-top: 24px;
+                    a{
+                        display: flex;
+                        flex-direction: column;
+                        align-items: center;
+                        color: var(--txt);
+                        text-decoration: none;
+                        margin-right: 25px;
+                        p{
+                            margin: 0;
+                            margin-bottom: 5px;
+                            font-size: 18px;
+                        }
+                        
+                        .underline{
+                            width: 10px;
+                            border: 2px solid White;
+                            border-radius: 100px;
+                            transition: width 0.05s ease-out;
+                        }
+                    }
+                    .home{.underline{width: 120%;}}
+                    a:hover{
+                        .underline{
+                            transition: width 0.1s ease-out;
+                            width: 80%;
+                        }
+                    }
+                }
+                .leftNav{
+                    margin-left: 8%;
+
+                }
+                .rightNav{
+                    margin-right: 8%;
+                }
+            }
+        }
+        .navBot{
+            display: flex;
+            margin-left: 8%;
+            color: var(--txt);
+            
+
+            .mainCont{
+                border-top: 8px solid var(--pri-crnr);
+                border-left: 3px solid var(--pri-crnr);
+                border-right: 3px solid var(--pri-crnr);
+                border-bottom: 1px solid var(--pri-crnr);
+                box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.5);
+                border-radius: 20px;
+                list-style: none;
+                margin-right: 1.5%;
+                margin-top: 10px;
+                background-color: var(--sec-ov);
+                backdrop-filter: blur(8px);
+                .topSide{
+                    border-bottom: 2px solid var(--pri-crnr);
+                    h2{
+                        font-size: 18px;
+                        margin: 4px;
+                        margin-left: 18px;
+                        font-weight: 300;
+                    }
+                }
+                .botSide{
+                    padding: 4px 18px;
+                    a{
+                        color: var(--txt);
+                        font-size: 12px;
+                        text-decoration: none;
+                        font-weight: 50;
+                        margin-right: 10px;
+                    }
+                }
+            }
+        }
+    }
+    main{
+        height: 2000px;
+        background-image: url(/Assets/img/covers/bfeCover.webp);
+    }
+
+}
