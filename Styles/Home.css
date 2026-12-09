@@ -143,19 +143,29 @@ body{
         height: auto;
         .headerPopular{
             display: flex;
-            width: 80%;
-            height: 70vh;
+            width: 90%;
+            height: 80vh;
             align-items: center;
             justify-content: center;
-            border: 5px solid var(--pri-crnr);
-            box-sizing: border-box;
-            overflow-x: auto;
             margin-top: 80px;
+            overflow: hidden;
+            .carousel{
+                display: flex;
+                width: max-content;
+                align-items: center;
+                animation: scroll 6s linear infinite;
+                gap: 1rem;
+                img{
+                    width: 800px;
+                    border-radius: 25px;
+                }
+            }
+            .carousel::-webkit-scrollbar{
+                display: none;
+            }
             
         }
-        .headerPopular::-webkit-scrollbar{
-            display: none;
-        }
+        
         .headerRecommend{
             position: relative;
             display: flex;
