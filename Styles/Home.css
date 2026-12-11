@@ -253,7 +253,6 @@ body{
                 }
 
                 .cardCarousel{
-                    scroll-behavior: smooth;
                     anchor-name: --carousel;
                     scroll-snap-type: x mandatory;
                     align-items: center;
@@ -599,7 +598,7 @@ body{
                                     height: 18px;
                                     background-color: var(--acc);
                                     width: 70px;
-                                    mask: url(/Assets/icon/rating.svg) no-repeat center / contain;
+                                    mask: url(../Assets/icon/rating.svg) no-repeat center / contain;
                                 }
                             }
                         }
