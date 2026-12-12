@@ -488,15 +488,17 @@ body{
                                 backdrop-filter: blur(2px);
                                 box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.5);
                                 border: 2px solid var(--pri-crnr);
+                                border-right: 5px solid var(--pri-crnr);
                                 border-radius: 5px 10px 10px 10px;
                                 margin-left: 25px;
                                 margin-top: 152px;
-                                padding: 8px 16px;
+                                padding: 4px 8px;
                                 .title{
                                     margin: 0;
                                     width: auto;
                                     max-width: 300px;
-                                    font-size: 18px;
+                                    white-space: nowrap;
+                                    font-size: 12px;
                                 }
                                 .genre{
                                     display: flex;
@@ -504,32 +506,34 @@ body{
                                     overflow-x: hidden;
                                     h2{
                                         margin: 0;
-                                        font-size: 14px;
+                                        font-size: 10px;
                                         margin-right: 10px;
+                                        color: var(--txt-mt);
                                     }
                                     p{
                                         margin: 0;
                                         white-space: nowrap;
                                         margin-right: 5px;
-                                        font-size: 10px;
+                                        font-size: 8px;
+                                        font-weight: normal;
                                         text-decoration: underline;
                                     }
                                 }
                                 .rating{
-                                    margin-top: 5px;
                                     display: flex;
                                     align-items: center;
                                     .rates{
                                         display: inline-block;
                                         background-color: var(--acc);
-                                        height: 18px;
-                                        width: 70px;
+                                        height: 12px;
+                                        width: 64px;
                                         margin-right: 5px;
                                         mask: url(../Assets/icon/rating.svg) no-repeat center / contain;
                                     }
                                     p{
                                         margin: 0;
-                                        font-size: 14px;
+                                        margin-top: 2px;
+                                        font-size: 10px;
                                     }
                                 }
 
