@@ -482,24 +482,26 @@ body{
                                 color: var(--txt);
                                 position: absolute;
                                 height: auto;
-                                max-width: auto;
+                                min-width: auto;
+                                width: auto;
                                 background-color: rgb(from var(--sec-2) r g b / 0.85);
                                 backdrop-filter: blur(2px);
                                 box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.5);
                                 border: 2px solid var(--pri-crnr);
                                 border-radius: 5px 10px 10px 10px;
                                 margin-left: 25px;
-                                margin-top: 15px;
+                                margin-top: 152px;
                                 padding: 8px 16px;
                                 .title{
-                                    display: flex;
-                                    width: fit-content;
                                     margin: 0;
+                                    width: auto;
+                                    max-width: 300px;
                                     font-size: 18px;
                                 }
                                 .genre{
                                     display: flex;
                                     align-items: center;
+                                    overflow-x: hidden;
                                     h2{
                                         margin: 0;
                                         font-size: 14px;
@@ -507,7 +509,8 @@ body{
                                     }
                                     p{
                                         margin: 0;
-                                        margin-right: 10px;
+                                        white-space: nowrap;
+                                        margin-right: 5px;
                                         font-size: 10px;
                                         text-decoration: underline;
                                     }
@@ -578,7 +581,7 @@ body{
                     display: flex;
                     justify-content: space-between;
                     align-items: center;
-                    margin-bottom: 25px;
+                    margin-bottom: 15px;
                     h1{
                         color: var(--txt);
                         font-size: 20px;
