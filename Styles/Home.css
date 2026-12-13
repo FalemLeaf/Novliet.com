@@ -575,7 +575,7 @@ body{
                         margin: 25px 0;
                         display: grid;
                         gap: 1rem 1rem;
-                        grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)) ;
+                        grid-template-columns: repeat(auto-fit, minmax(134px, 1fr)) ;
                         grid-auto-rows: auto;
                         align-items: center;
                         width: 100%;
@@ -583,17 +583,16 @@ body{
                             --brdr-rad: 5px 10px 10px 5px;
                             position: relative;
                             display: flex;
-                            border-radius: var(--brdr-rad);
-                            box-shadow: 8px 8px 12px rgba(0, 0, 0, 0.5);
+                            filter: drop-shadow(8px 8px 12px rgba(0, 0, 0, 0.5));
                             margin-right: 20px;
                             height: 200px;
-                            min-width: 130px;
+                            min-width: 134px;
                             transition: 0.1s ease-out;
                             img{
                                 border-radius: var(--brdr-rad);
                                 border: 2px solid var(--pri-crnr);
+                                height: auto;
                                 width: 100%;
-                                height: 100%;
                             }
                             .desc{
                                 display: flex;
@@ -833,6 +832,7 @@ body{
 
                 .cardLists{
                     width: 90%;
+
                 }
                 .sidebar{
                     width: 90%;
