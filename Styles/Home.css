@@ -876,6 +876,7 @@ body{
         .bottom{
             display: flex;
             justify-content: space-between;
+            margin-top: 25px;
             width: 90%;
             p{
                 color: var(--txt-mt);
@@ -892,14 +893,22 @@ body{
                 }
             }
             .rightSide{
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
                 padding-left: 50px;
                 border-left: 3px solid  var(--txt-mt);
                 height: 90%;
+                p{
+                    text-align: justify;
+                    margin-top: 0;
+                }
                 li{
                     display: flex;
                     justify-content: space-between;
                     list-style: none;
                     width: 100%;
+                    
                     a{
                         color: var(--txt);
                     }
@@ -912,6 +921,10 @@ body{
             padding-bottom: 0;
             p{
                 font-size: 10px;
+            }
+            .disclaimer{
+                font-size: 8px;
+                width: 90%;
             }
             .bottom{
                 margin-top: 12px;
@@ -926,6 +939,7 @@ body{
                 .rightSide{
                     width: 50%;
                     padding-left: 10px;
+                    
                     li{
                         a{
                             font-size: 10px;
