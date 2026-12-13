@@ -551,14 +551,16 @@ body{
                         align-items: center;
                         position: relative;
                         width: 100%;
+                        height: 52px;
                         margin-left: 2.5%;
                         .icon{
                             position: absolute;
                             display: inline-block;
                             width: 52px;
                             height: 52px;
+                            margin-bottom: 10px;
                             background-color: var(--acc); 
-                            mask: url(../Assets/icon/trend.svg)  no-repeat center / contain;
+                            mask: url(../Assets/icon/trend.svg)   center / contain;
                             left: -30px;
                         }
                         h2{
@@ -576,21 +578,20 @@ body{
                         margin: 25px 0;
                         display: grid;
                         gap: 1rem 1rem;
-                        grid-template-columns: repeat(auto-fit, minmax(134px, 1fr)) ;
-                        grid-auto-rows: auto;
+                        grid-template-columns: repeat(auto-fit, minmax(134px, 1fr));
+                        grid-auto-rows:  auto;
                         align-items: center;
                         width: 100%;
                         .card{
                             --brdr-rad: 5px 10px 10px 5px;
-                            position: relative;user-select: none;
-                            -webkit-touch-callout:none;
-                            display: flex;
-                            filter: drop-shadow(8px 8px 12px rgba(0, 0, 0, 0.5));
-                            margin-right: 20px;
-                            height: 200px;
-                            min-width: 134px;
                             transition: 0.1s ease-out;
+                            margin-right: 20px;
+                            position: relative;
+                            min-width: 134px;
+                            display: flex;
+                            height: 200px;
                             img{
+                                filter: drop-shadow(4px 4px 4px rgba(0, 0, 0, 0.4));
                                 border-radius: var(--brdr-rad);
                                 border: 2px solid var(--pri-crnr);
                                 height: auto;
@@ -607,7 +608,6 @@ body{
                                 min-width: auto;
                                 width: auto;
                                 background-color: rgb(from var(--sec-2) r g b / 0.85);
-                                backdrop-filter: blur(2px);
                                 box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.5);
                                 border: 2px solid var(--pri-crnr);
                                 border-right: 5px solid var(--pri-crnr);
@@ -620,7 +620,7 @@ body{
                                     width: auto;
                                     max-width: 300px;
                                     white-space: nowrap;
-                                    font-size: 12px;
+                                    font-size: 0.8rem;
                                 }
                                 .genre{
                                     display: flex;
@@ -628,15 +628,15 @@ body{
                                     overflow-x: hidden;
                                     h2{
                                         margin: 0;
-                                        font-size: 10px;
+                                        font-size: 0.65rem;
                                         margin-right: 10px;
                                         color: var(--txt-mt);
                                     }
                                     p{
                                         margin: 0;
                                         white-space: nowrap;
+                                        font-size: 0.65rem;
                                         margin-right: 5px;
-                                        font-size: 8px;
                                         font-weight: normal;
                                         text-decoration: underline;
                                     }
@@ -665,13 +665,14 @@ body{
                         .card:hover{
                             transform: scale(1.1);
                             rotate: -1.5deg;
-                                z-index: 20;
+                                z-index: 10;
                             transition: 0.1s ease-out;
                             .desc{
                                 transition: 1s ease-out;
                                 pointer-events: none;
                                 rotate: 1.5deg;
                                 display: flex;
+                                z-index: 20;
 
                             }
                         }
@@ -688,6 +689,17 @@ body{
                             background-color: var(--acc); 
                             mask: url(../Assets/icon/love.svg)  no-repeat center / contain;
                             left: -30px;
+                        }
+                    }
+                }
+            }
+            @media (min-width:1600px) {
+                .cardLists{
+                    width: auto;
+                    .cat{
+                        width: 110%;
+                        .cardCarousel{
+                            grid-template-columns: 134px 134px 134px 134px 134px;
                         }
                     }
                 }
