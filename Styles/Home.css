@@ -474,7 +474,6 @@ body{
                         height: 32px;
                     }
                     .cardCarousel{
-                        overflow-x: hidden;
                         height: 200px;
                         gap: 0 1rem;
                         .card{
@@ -530,6 +529,8 @@ body{
             display: flex;
             margin-top: 50px;
             justify-content: center;
+            overflow-x: hidden;
+            
             width: 100%;
             height: auto;
 
@@ -581,7 +582,8 @@ body{
                         width: 100%;
                         .card{
                             --brdr-rad: 5px 10px 10px 5px;
-                            position: relative;
+                            position: relative;user-select: none;
+                            -webkit-touch-callout:none;
                             display: flex;
                             filter: drop-shadow(8px 8px 12px rgba(0, 0, 0, 0.5));
                             margin-right: 20px;
