@@ -474,7 +474,7 @@ body{
                         height: 32px;
                     }
                     .cardCarousel{
-                        overflow-y: hidden;
+                        overflow-x: hidden;
                         height: 200px;
                         gap: 0 1rem;
                         .card{
