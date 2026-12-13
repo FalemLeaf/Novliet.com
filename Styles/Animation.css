@@ -1,8 +1,4 @@
 @keyframes scroll {
+
   to { transform: translateX(-50%); }
-}
-@keyframes pop {
-  0%   { transform: scale(.8); opacity: .4; }
-  50%  { transform: scale(1);  opacity: 1;  }
-  100% { transform: scale(.8); opacity: .4; }
 }
