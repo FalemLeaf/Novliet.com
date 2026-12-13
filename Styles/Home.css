@@ -829,6 +829,7 @@ body{
             .mainContent{
                 flex-direction: column;
                 align-items: center;
+                margin-top: 10px;
 
                 .cardLists{
                     width: 90%;
