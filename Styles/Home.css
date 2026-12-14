@@ -45,7 +45,7 @@ body{
                         align-items: center;
                         color: var(--txt);
                         text-decoration: none;
-                        margin-right: 10px;
+                        margin-right: 25px;
                         p{
                             margin: 0;
                             margin-bottom: 5px;
@@ -128,7 +128,7 @@ body{
                 .navLinks{
                     padding-left: 0;
                     li{
-                        margin-top: 30px;
+                        margin-top: 31px;
                         a{
                             p{
                                 font-size: 12px;
@@ -222,6 +222,7 @@ body{
                 .headerPopular{
                     margin-top: 100px;
                     .carousel{
+                        gap: 0.5rem;
                         padding: 0;
                         img{
                             border-radius: 12px;
@@ -459,7 +460,7 @@ body{
                     }
                     .cardCarousel{
                         height: 200px;
-                        gap: 0 1rem;
+                        gap: 0 0.5rem;
                         .card{
                             min-width: 246px;
                             border-radius: 12px;
