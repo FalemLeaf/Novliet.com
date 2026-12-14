@@ -187,13 +187,13 @@ body{
                 align-items: center;
                 .icon{
                     display: inline-block;
-                    width: 32px;
-                    height: 32px;
+                    width: 28px;
+                    height: 28px;
                     background-color: var(--txt-mt);
                     mask: url(../Assets/icon/auth.svg) no-repeat center / contain; 
                 }
                 p{
-                    margin: 0;
+                    margin: 8px 0;
                     font-style: italic;
                 }
             }
