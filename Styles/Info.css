@@ -252,6 +252,15 @@ body{
                 display: flex;
                 flex-direction: column;
                 align-items: center;
+                .title{
+                    font-size: 20px;
+
+                }
+                .auth{
+                    p{
+                        font-size: 14px;
+                    }
+                }
                 .genre{
                     h1{
                         font-size: 16px;
