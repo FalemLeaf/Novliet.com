@@ -355,7 +355,7 @@ body{
             .mainContent{
                 flex-direction: column;
                 align-items: center;
-                margin-top: 10px;
+                margin-top: 125px;
 
                 .cardLists{
                     width: 90%;
