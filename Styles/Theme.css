@@ -1,0 +1,17 @@
+:root {
+  --pri: #842325;                    /* main brand color */
+  
+  --sec: #171717;                    /* main background */
+  --sec-2: #202020;                  /* surface background */
+  --sec-3: #282C2F;                  /* card background */
+  --sec-ov: rgba(26, 26, 26, 0.75);   /* overlay background */
+  --sec-sb: rgba(41, 41, 41, 0.5);   /* subtle background */
+  --pri-crnr: #91272B;                 /* card corner color */
+
+  --acc: #FFE500;                    /* highlight color */
+
+  --txt: #FFFFFF;                    /* main text */
+  --txt-mt: rgba(255, 255, 255, 0.5);/* muted text */
+
+  --tint: #5C68A0;                   /* card tint */
+}

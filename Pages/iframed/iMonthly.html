@@ -1,0 +1,298 @@
+<html>
+    <style>
+        @import url(../../Styles/Fonts.css);
+        @import url(../../Styles/Theme.css);
+        body{
+            color: var(--txt);
+            font-family: jet;
+            overflow-y: hidden;
+            .top{
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 0 10px;
+                h1{
+                    font-size: 24px;
+                }
+                li{
+                    display: flex;
+                    justify-content: space-between;
+                    list-style: none;
+                    background-color: var(--sec);
+                    border-radius: 8px;
+                    width: 160px;
+                    padding: 6px;
+                    a{
+                        color: var(--txt);
+                        background-color: var(--pri);
+                        text-decoration: none;
+                        border-radius: 6px;
+                        padding: 6px 8px;
+                        font-size: 14px;
+                    }
+                    .weekly{
+                        background-color: var(--sec);
+                    }
+                    .weekly:hover{
+                        background-color: var(--sec-3);
+                    }
+                }
+            }
+            .cardLists::-webkit-scrollbar{
+                display: none;
+            }
+            .cardLists{
+                padding: 0 10px;
+                height: 90%;
+                overflow-y: auto;
+                .card{
+                    display: flex;
+                    align-items: center;
+                    margin: 16px 0;
+                    .cover{
+                        position: relative;
+                        margin-right: 10px;
+                        .num{
+                            position: absolute;
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            background-color: var(--acc);
+                            padding: 6px;
+                            height: 12px;
+                            width: 12px;
+                            border-radius: 100%;
+                            color: var(--sec);
+                            font-weight: bolder;
+                            font-size: 12px;
+                            margin: 0;
+                            top: -8px;
+                            box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+                            left: -8px;
+                        }
+                        img{
+                            box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.25);
+                            width: 64px;
+                            border-radius: 4px 8px 8px 4px;
+                            border: 2px solid var(--pri);
+                        }
+                    }
+                    .desc{
+                        overflow-x: hidden;
+                        text-overflow: ellipsis;
+                        h1{
+                            font-size: 18px;
+                            margin: 0;
+                        }
+                        .genre{
+                            display: flex;
+                            align-items: center;
+                            h1{
+                                margin-right: 5px;
+                                color: var(--txt-mt);
+                                font-size: 16px;
+                            }
+                            p{
+                                margin: 0;
+                                font-size: 12px;
+                                margin-left: 8px;
+                                text-decoration: underline;
+                            }
+                        }
+                        .rating{
+                            display: flex;
+                            align-items: center;
+                            .icon{
+                                display: inline-block;
+                                height: 24px;
+                                width: 72px;
+                                background-color: var(--acc); 
+                                mask: url(../../Assets/icon/rating.svg)  no-repeat center / contain;
+                            }
+                            p{
+                                margin: 0;
+                                margin-left: 5px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    </style>
+    <body>
+        <section class="top">
+            <h1>Popular</h1>
+            <li>
+               <a class="weekly" href="../../Pages/iframed/iWeekly.html">Weekly</a> 
+               <a class="monthly" href="../../Pages/iframed/iMonthly.html">Monthly</a> 
+            </li>
+        </section>
+        <section class="cardLists">
+            <div class="card">
+                <div class="cover">
+                    <p class="num">1</p>
+                    <img src="../../Assets/img/covers/sololCover.webp" alt="cover">
+                </div>
+                <div class="desc">
+                    <h1 class="title">Solo Leveling</h1>
+                    <div class="genre"><h1>Genre: </h1><p>Action</p><p>Fantasy</p><p>Adventure</p></div>
+                    <div class="rating"><span class="icon"></span><p>8.90</p></div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="cover">
+                    <p class="num">2</p>
+                    <img src="../../Assets/img/covers/fmaCover.webp" alt="cover">
+                </div>
+                <div class="desc">
+                    <h1 class="title">Fullmetal Alchemist</h1>
+                    <div class="genre"><h1>Genre: </h1><p>Action</p><p>Adventure</p><p>Fantasy</p></div>
+                    <div class="rating"><span class="icon"></span><p>8.97</p></div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="cover">
+                    <p class="num">3</p>
+                    <img src="../../Assets/img/covers/berserkCover.webp" alt="cover">
+                </div>
+                <div class="desc">
+                    <h1 class="title">Berserk</h1>
+                    <div class="genre"><h1>Genre: </h1><p>Action</p><p>Dark Fantasy</p><p>Drama</p></div>
+                    <div class="rating"><span class="icon"></span><p>9.47</p></div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="cover">
+                    <p class="num">4</p>
+                    <img src="../../Assets/img/covers/orvCover.webp" alt="cover">
+                </div>
+                <div class="desc">
+                    <h1 class="title">Omniscient Reader's Viewpoint</h1>
+                    <div class="genre"><h1>Genre: </h1><p>Action</p><p>Fantasy</p><p>Adventure</p></div>
+                    <div class="rating"><span class="icon"></span><p>9.10</p></div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="cover">
+                    <p class="num">5</p>
+                    <img src="../../Assets/img/covers/aotCover.webp" alt="cover">
+                </div>
+                <div class="desc">
+                    <h1 class="title">Attack on Titan</h1>
+                    <div class="genre"><h1>Genre: </h1><p>Action</p><p>Dark Fantasy</p><p>Drama</p></div>
+                    <div class="rating"><span class="icon"></span><p>9.05</p></div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="cover">
+                    <p class="num">6</p>
+                    <img src="../../Assets/img/covers/dsCover.webp" alt="cover">
+                </div>
+                <div class="desc">
+                    <h1 class="title">Demon Slayer: Kimetsu no Yaiba</h1>
+                    <div class="genre"><h1>Genre: </h1><p>Action</p><p>Fantasy</p><p>Historical</p></div>
+                    <div class="rating"><span class="icon"></span><p>8.70</p></div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="cover">
+                    <p class="num">7</p>
+                    <img src="../../Assets/img/covers/frierenCover.webp" alt="cover">
+                </div>
+                <div class="desc">
+                    <h1 class="title">Frieren: Beyond Journey's End</h1>
+                    <div class="genre"><h1>Genre: </h1><p>Adventure</p><p>Fantasy</p><p>Drama</p></div>
+                    <div class="rating"><span class="icon"></span><p>9.30</p></div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="cover">
+                    <p class="num">8</p>
+                    <img src="../../Assets/img/covers/gedCover.webp" alt="cover">
+                </div>
+                <div class="desc">
+                    <h1 class="title">The Greatest Estate Developer</h1>
+                    <div class="genre"><h1>Genre: </h1><p>Comedy</p><p>Fantasy</p><p>Adventure</p></div>
+                    <div class="rating"><span class="icon"></span><p>9.13</p></div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="cover">
+                    <p class="num">9</p>
+                    <img src="../../Assets/img/covers/sxfCover.webp" alt="cover">
+                </div>
+                <div class="desc">
+                    <h1 class="title">Spy x Family</h1>
+                    <div class="genre"><h1>Genre: </h1><p>Action</p><p>Comedy</p><p>Slice of Life</p></div>
+                    <div class="rating"><span class="icon"></span><p>8.50</p></div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="cover">
+                    <p class="num">10</p>
+                    <img src="../../Assets/img/covers/acdCover.webp" alt="cover">
+                </div>
+                <div class="desc">
+                    <h1 class="title">The Apothecary Diaries</h1>
+                    <div class="genre"><h1>Genre: </h1><p>Drama</p><p>Mystery</p><p>Historical</p></div>
+                    <div class="rating"><span class="icon"></span><p>8.90</p></div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="cover">
+                    <p class="num">11</p>
+                    <img src="../../Assets/img/covers/cmCover.webp" alt="cover">
+                </div>
+                <div class="desc">
+                    <h1 class="title">Chainsaw Man</h1>
+                    <div class="genre"><h1>Genre: </h1><p>Action</p><p>Dark Fantasy</p><p>Horror</p></div>
+                    <div class="rating"><span class="icon"></span><p>8.70</p></div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="cover">
+                    <p class="num">12</p>
+                    <img src="../../Assets/img/covers/jjkCover.webp" alt="cover">
+                </div>
+                <div class="desc">
+                    <h1 class="title">Jujutsu Kaisen</h1>
+                    <div class="genre"><h1>Genre: </h1><p>Action</p><p>Supernatural</p><p>Dark Fantasy</p></div>
+                    <div class="rating"><span class="icon"></span><p>8.85</p></div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="cover">
+                    <p class="num">13</p>
+                    <img src="../../Assets/img/covers/elcdCover.webp" alt="cover">
+                </div>
+                <div class="desc">
+                    <h1 class="title">Eleceed</h1>
+                    <div class="genre"><h1>Genre: </h1><p>Action</p><p>Comedy</p><p>Supernatural</p></div>
+                    <div class="rating"><span class="icon"></span><p>9.02</p></div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="cover">
+                    <p class="num">14</p>
+                    <img src="../../Assets/img/covers/bfeCover.webp" alt="cover">
+                </div>
+                <div class="desc">
+                    <h1 class="title">The Beginning After the End</h1>
+                    <div class="genre"><h1>Genre: </h1><p>Action</p><p>Fantasy</p><p>Adventure</p></div>
+                    <div class="rating"><span class="icon"></span><p>8.90</p></div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="cover">
+                    <p class="num">15</p>
+                    <img src="../../Assets/img/covers/nmCover.webp" alt="cover">
+                </div>
+                <div class="desc">
+                    <h1 class="title">Nano Machine</h1>
+                    <div class="genre"><h1>Genre: </h1><p>Action</p><p>Martial Arts</p><p>Sci-Fi</p></div>
+                    <div class="rating"><span class="icon"></span><p>8.95</p></div>
+                </div>
+            </div>
+        </section>
+    </body>
+</html>
