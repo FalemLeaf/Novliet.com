@@ -59,7 +59,7 @@ body{
                             transition: width 0.05s ease-out;
                         }
                     }
-                    .home{.underline{width: 120%;}}
+                    .contact,.about{.underline{width: 120%;}}
                     a:hover{
                         .underline{
                             transition: width 0.1s ease-out;
